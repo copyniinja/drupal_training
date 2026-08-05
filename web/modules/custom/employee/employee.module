@@ -1,0 +1,17 @@
+<?php
+
+
+/**
+ * Implements hook_theme().
+ */
+function employee_theme()
+{
+  return [
+    "employee_page" => [
+      "template" => "employee-page",
+      "variables" => [
+        "name" => NULL
+      ]
+    ]
+  ];
+}

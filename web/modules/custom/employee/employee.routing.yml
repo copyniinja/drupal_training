@@ -1,0 +1,7 @@
+employee.home:
+  path: '/employee'
+  defaults:
+    _controller: '\Drupal\employee\Controller\EmployeeController::index'
+    _title: 'Employee'
+  requirements:
+    _permission: 'access content'

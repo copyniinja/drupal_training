@@ -1,0 +1,5 @@
+name: Common 
+type: module
+description: Shared services and utilities for all custom modules.
+package: Training
+core_version_requirement: ^10  

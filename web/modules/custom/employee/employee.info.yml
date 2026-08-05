@@ -1,0 +1,7 @@
+name: Employee
+type: module 
+description: Employee management module
+package: Training
+core_version_requirement: ^10
+dependencies:
+  - common 
